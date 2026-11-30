@@ -22,4 +22,4 @@
 
 ## Connect With Me
 - LinkedIn : https://www.linkedin.com/in/ujjwal-thakur-684776432/
-- Email : ujjwalthakur8d@gmail.com , 2601730293@krmu.edu.in
+- Email : 2601730293@krmu.edu.in
