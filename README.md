@@ -13,6 +13,7 @@
 | Concepts | File Systems, Process Management, REST APIs, Markdown |
 
 ## Featured Projects
+- [DeveloperPortfolio](https://github.com/NotBigU/DeveloperPortfolio) - CSE103 Capstone Project covering Linux commands, Bash scripting, REST APIs and web development.
 - [CSE103 Lab — LAB 3](https://github.com/NotBigU/cse103-lab-LAB3)
   Git workflows, API interaction, and Markdown documentation
 
